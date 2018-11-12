@@ -66,6 +66,8 @@ class MyClass
 
      private void MyPrivateMethod() { }
      protected void MyProtectedMethod() { }
+     
+     public void SomeOtherMethod() { }
 }
 ```
 
