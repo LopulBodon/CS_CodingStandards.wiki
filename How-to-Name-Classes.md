@@ -23,6 +23,6 @@ Classes belonging to a final product do not have to follow the prefix rule. It i
 Examples
 
 For BookDisplayer: BD_User [sugested], BookDisplayerUser [fine], User [fine]
-For OnliceCarRacing: OCR_Player [suggested], OnlineCarRacingPlayer [fine, but ugly], Player [fine]
+For OnlineCarRacing: OCR_Player [suggested], OnlineCarRacingPlayer [fine, but ugly], Player [fine]
 For Mario: MRO_DataReader [suggested], MarioDataReader [fine], DataReader [fine]
 ```
