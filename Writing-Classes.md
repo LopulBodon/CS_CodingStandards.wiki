@@ -103,7 +103,7 @@ Enums start with `e` prefix followed by the enum name, i.e., `eCityCommons, eDay
 
 All initializations are handled in the constructor (except constants obviously). If it is a Unity project and there is no constructor, then the parts that do not depend on other components are initialized in Awake (or LB_Awake) method, and the parts depending on other components are initialized in Start (or LB_Start) method.
 
-Other writing styles are adopted from .NET framework design guidelines. Private and protected members are lowercase and camel case. Public members are camel case. Methods and properties are uppercase and camel case regardless their accessibility level. Parameters also adopt .NET framework design guidelines.
+Other writing styles are adopted from .NET framework design guidelines. Private and protected members are lowercase and camel case. Public members are uppercase for the first character and camel case. Methods and properties are uppercase for the first character and camel case regardless their accessibility level. Parameters also adopt .NET framework design guidelines.
 
 ```
 class MyClass : SomeBase
