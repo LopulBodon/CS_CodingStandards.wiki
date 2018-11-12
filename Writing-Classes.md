@@ -24,7 +24,7 @@ class MyClass
      // private methods
 }
 ```
-If it is a Unity project, then core Unity methods, such as Awake, Start, Update (or Löpül Bodon versions of these methods, such as LB_Awake), and so on, are added right after the constructors -if there are constructors- in Unity's call order. Then, the order would be:
+If it is a Unity project, then core Unity methods, such as Awake, Start, Update (or Löpül Bodon versions of these methods, such as LB_Awake), and so on, are added right after the constructors -if there are any- in Unity's call order. Then, the order would be:
 
 ```
 class MyClass
